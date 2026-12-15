@@ -1,16 +1,15 @@
-## Hi there 👋
+![sudacc / Side Quest Lab](./side-quest.svg)
 
-<!--
-**sudacc1208/sudacc1208** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**主线暂停，先做个小工具。**
 
-Here are some ideas to get you started:
+<details>
+<summary>按一下：今天的支线</summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> 找一个你说过三次「下次再弄」的小麻烦。  
+> 今天只解决第一步。
+
+</details>
+
+---
+
+[LiteMD](https://github.com/sudacc1208/litemd-reader) · [LiteShell](https://github.com/sudacc1208/liteshell-ssh) · [我的 Stars](https://github.com/sudacc1208?tab=stars)
