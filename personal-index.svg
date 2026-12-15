@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" width="1000" height="390" role="img" aria-labelledby="cover-title cover-desc">
+<title id="cover-title">sudacc. — Notes from the margins</title>
+<desc id="cover-desc">Editorial cover with a large serif wordmark, cream-white paper, charcoal linework and one amber dot.</desc>
+<defs><clipPath id="disc"><circle cx="808" cy="204" r="108"/></clipPath></defs>
+<rect x=".5" y=".5" width="999" height="389" fill="#F7F8F4" stroke="#CFD3CC"/>
+<g stroke="#222521" fill="none"><path d="M47 70.5H953M47 335.5H953"/></g>
+<g font-family="Arial,Helvetica,sans-serif" font-size="15" letter-spacing="2.9" fill="#272A25">
+<text x="48" y="46" font-weight="700">PERSONAL INDEX</text>
+<text x="951" y="46" text-anchor="end">@SUDACC1208</text>
+<text x="48" y="366" font-size="14" letter-spacing="2.4">NOTES FROM THE MARGINS</text>
+<text x="951" y="366" text-anchor="end" font-size="14" letter-spacing="2.4">FIG. 01</text>
+</g>
+<text x="35" y="268" fill="#151813" font-family="Georgia,'Times New Roman',serif" font-size="153" letter-spacing="-8">sudacc<tspan fill="#A85B0B">.</tspan></text>
+<g clip-path="url(#disc)" stroke="#222521" stroke-width="1.25" opacity=".86" fill="none"><path d="M692.00 89 C589.00 174 811.00 238 714.00 328"/><path d="M699.55 89 C596.55 174 818.55 238 721.55 328"/><path d="M707.10 89 C604.10 174 826.10 238 729.10 328"/><path d="M714.65 89 C611.65 174 833.65 238 736.65 328"/><path d="M722.20 89 C619.20 174 841.20 238 744.20 328"/><path d="M729.75 89 C626.75 174 848.75 238 751.75 328"/><path d="M737.30 89 C634.30 174 856.30 238 759.30 328"/><path d="M744.85 89 C641.85 174 863.85 238 766.85 328"/><path d="M752.40 89 C649.40 174 871.40 238 774.40 328"/><path d="M759.95 89 C656.95 174 878.95 238 781.95 328"/><path d="M767.50 89 C664.50 174 886.50 238 789.50 328"/><path d="M775.05 89 C672.05 174 894.05 238 797.05 328"/><path d="M782.60 89 C679.60 174 901.60 238 804.60 328"/><path d="M790.15 89 C687.15 174 909.15 238 812.15 328"/><path d="M797.70 89 C694.70 174 916.70 238 819.70 328"/><path d="M805.25 89 C702.25 174 924.25 238 827.25 328"/><path d="M812.80 89 C709.80 174 931.80 238 834.80 328"/><path d="M820.35 89 C717.35 174 939.35 238 842.35 328"/><path d="M827.90 89 C724.90 174 946.90 238 849.90 328"/><path d="M835.45 89 C732.45 174 954.45 238 857.45 328"/><path d="M843.00 89 C740.00 174 962.00 238 865.00 328"/><path d="M850.55 89 C747.55 174 969.55 238 872.55 328"/><path d="M858.10 89 C755.10 174 977.10 238 880.10 328"/><path d="M865.65 89 C762.65 174 984.65 238 887.65 328"/><path d="M873.20 89 C770.20 174 992.20 238 895.20 328"/><path d="M880.75 89 C777.75 174 999.75 238 902.75 328"/><path d="M888.30 89 C785.30 174 1007.30 238 910.30 328"/><path d="M895.85 89 C792.85 174 1014.85 238 917.85 328"/><path d="M903.40 89 C800.40 174 1022.40 238 925.40 328"/></g>
+<circle cx="808" cy="204" r="108" fill="none" stroke="#222521" stroke-width="1"/>
+<circle cx="875" cy="140" r="12" fill="#F7F8F4" stroke="#242721" stroke-width="1"/>
+<circle cx="875" cy="140" r="4.2" fill="#A85B0B"/>
+</svg>
