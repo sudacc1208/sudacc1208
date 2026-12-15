@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336" role="img" aria-labelledby="title desc">
+<title id="title">sudacc / Side Quest Lab</title><desc id="desc">Black and amber lab sign with a pixel-style potion bottle.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#F8C956" opacity=".2"/></pattern></defs>
+<path fill="#131718" d="M0 0h960v336H0z"/><path fill="none" stroke="#F8C956" stroke-opacity=".72" stroke-width="2" d="M1 1h958v334H1z"/><path fill="#F8C956" d="M0 0h12v336H0z"/>
+<path fill="url(#grid)" d="M685 1h274v334H685z"/><path fill="none" stroke="#F8C956" stroke-opacity=".38" d="M685 0v336M13 68h946M13 269h946"/>
+<g font-family="ui-monospace,Consolas,monospace">
+<text x="48" y="43" fill="#F8C956" font-size="21" letter-spacing="2">SUDACC / LAB LOG</text>
+<text x="933" y="43" fill="#F8C956" font-size="17" text-anchor="end" letter-spacing="1.2">FIG. 01</text>
+<text x="44" y="193" fill="#FAF4E4" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="95" letter-spacing="-5">sudacc<tspan fill="#F8C956">.</tspan></text>
+<text x="50" y="237" fill="#F8C956" font-size="25" letter-spacing="4">SIDE QUEST LAB</text>
+<text x="49" y="309" fill="#FAF4E4" font-size="21">> main quest paused_</text>
+<path d="M715 302h11m-5.5-5.5v11" stroke="#F8C956" stroke-width="1.5"/>
+<text x="935" y="308" fill="#F8C956" font-size="16" text-anchor="end" letter-spacing="1.1">STATUS: CURIOUS</text>
+</g>
+<g transform="translate(740 85)" stroke-linejoin="miter">
+<path fill="none" stroke="#F8C956" stroke-opacity=".45" stroke-dasharray="3 5" d="M46 0v172m-48-85h166"/>
+<path d="M33 21h62v17H83v27h11v12h12v12h12v57h-12v12H22v-12H10V89h12V77h12V65h11V38H33z" transform="translate(11 0)" stroke="#F8C956" stroke-width="5" fill="#131718"/>
+<path fill="#F8C956" d="M27 103h42v-10h24v10h30v39h-12v11H39v-11H27z"/>
+<path fill="#131718" d="M90 111h9v9h-9zm-32 18h7v7h-7z"/><path fill="#FAF4E4" d="M54 71h9v9h-9zm24 15h7v7h-7z"/>
+<path fill="#F8C956" d="M144 56h6v8h8v6h-8v8h-6v-8h-8v-6h8zM12 44h7v7h-7z"/>
+</g></svg>
