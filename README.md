@@ -1,15 +1,12 @@
-![sudacc / Side Quest Lab](./side-quest.svg)
+![sudacc. / Notes from the margins](./personal-index.svg)
 
-**主线暂停，先做个小工具。**
+这里放一些还没玩够的东西。
 
 <details>
-<summary>按一下：今天的支线</summary>
+<summary>翻到封底</summary>
 
-> 找一个你说过三次「下次再弄」的小麻烦。  
-> 今天只解决第一步。
+没写进计划里的东西，反而常常做完了。
 
 </details>
 
----
-
-[LiteMD](https://github.com/sudacc1208/litemd-reader) · [LiteShell](https://github.com/sudacc1208/liteshell-ssh) · [我的 Stars](https://github.com/sudacc1208?tab=stars)
+[LiteMD](https://github.com/sudacc1208/litemd-reader) · [LiteShell](https://github.com/sudacc1208/liteshell-ssh) · [Stars](https://github.com/sudacc1208?tab=stars)
