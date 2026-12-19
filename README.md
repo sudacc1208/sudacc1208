@@ -1,3 +1,26 @@
-![sudacc](./side-quest.svg)
+![sudacc · Side Quest Lab，黑黄像素封面](./side-quest.svg)
 
-[LiteMD](https://github.com/sudacc1208/litemd-reader) · [LiteShell](https://github.com/sudacc1208/liteshell-ssh) · [Stars](https://github.com/sudacc1208?tab=stars)
+**苏打 · Java 开发**  
+平时写后端，下班做点 Windows 桌面工具，也给自己常用的开源软件修 bug。
+
+[开源贡献](#开源贡献) · [桌面工具](#桌面工具) · [GitHub 收藏](https://github.com/sudacc1208?tab=stars)
+
+### 开源贡献
+
+| 项目 | 已合入的改动 |
+| :--- | :--- |
+| [DBX](https://github.com/t8y2/dbx) | [#17100](https://github.com/t8y2/dbx/pull/17100) 让 MySQL 表统计查询遵循连接超时设置。 |
+| [Motty](https://github.com/t8y2/motty) | [#3435](https://github.com/t8y2/motty/pull/3435) 在终端右键菜单加入锁定入口；[#3434](https://github.com/t8y2/motty/pull/3434) 让长命令预览不再撑开布局。 |
+
+[更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
+
+### 桌面工具
+
+- **[LiteShell](https://github.com/sudacc1208/liteshell-ssh)**：一个面向 Windows 的 SSH 桌面客户端，终端、SFTP 和 Linux 监控放在同一个窗口。
+- **[LiteMD](https://github.com/sudacc1208/litemd-reader)**：本地 Markdown 阅读器，打开文件先看内容，需要时再切到编辑。
+
+### 最近在看
+
+- [Impeccable](https://github.com/pbakaus/impeccable)：给 AI 写的界面做设计检查。
+- [HyperFrames](https://github.com/heygen-com/hyperframes)：用 HTML 写动画，把它渲染成视频。
+- [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills)：让编码助手认识 Markdown、Bases 和 Canvas。
