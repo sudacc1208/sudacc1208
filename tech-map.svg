@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="386" viewBox="0 0 960 386" role="img" aria-labelledby="title desc">
+<title id="title">Tech map · Side Quest Lab</title>
+<desc id="desc">A map of current development and exploration, from desktop to server. Working tools: Java, TypeScript, Docker and Linux. Exploring: Blender, Three.js and Python.</desc>
+<defs>
+  <pattern id="grid" width="34" height="25" patternUnits="userSpaceOnUse"><path d="M34 0H0V25" fill="none" stroke="#F8C956" stroke-opacity=".11"/></pattern>
+  <style>.signal{animation:blink 3.5s ease-in-out infinite}@keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.signal{animation:none;opacity:.65}}</style>
+</defs>
+<rect width="960" height="386" fill="#131718"/>
+<rect x="1" y="1" width="958" height="384" fill="none" stroke="#F8C956" stroke-opacity=".68" stroke-width="2"/>
+<path fill="#F8C956" d="M0 0h12v386H0z"/>
+<g font-family="ui-monospace,Consolas,monospace">
+  <text x="40" y="39" fill="#F8C956" font-size="22" font-weight="700" letter-spacing="3">TECH MAP</text>
+  <text x="921" y="39" fill="#F8C956" font-size="18" text-anchor="end">FIG. 02</text>
+  <path d="M13 57h946" stroke="#F8C956" stroke-opacity=".38"/>
+  <rect x="185" y="76" width="720" height="249" fill="url(#grid)"/>
+  <path d="M185 76v249h720M185 200h720M545 76v249" fill="none" stroke="#F8C956" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="m897 319 8 6-8 6m-718-247 6-8 6 8" fill="none" stroke="#F8C956" opacity=".65"/>
+  <text x="43" y="131" fill="#EFE5CA" font-size="17" letter-spacing="1">IN USE</text>
+  <text x="43" y="260" fill="#EFE5CA" font-size="17" letter-spacing="1">EXPLORING</text>
+  <text x="185" y="356" fill="#F8C956" font-size="17" letter-spacing="2">DESKTOP</text>
+  <text x="905" y="356" fill="#F8C956" font-size="17" text-anchor="end" letter-spacing="2">SERVER</text>
+  <g fill="#FAF4E4" font-size="24" font-weight="700">
+    <text x="257" y="151">TypeScript</text>
+    <text x="703" y="118">Java</text>
+    <text x="645" y="175">Linux / Docker</text>
+    <text x="236" y="254">Blender</text>
+    <text x="356" y="298">Three.js</text>
+    <text x="608" y="254">Python</text>
+  </g>
+  <g fill="#F8C956"><path d="M237 136h10v10h-10zM683 103h10v10h-10zM625 160h10v10h-10z"/><g opacity=".65"><path d="M216 239h10v10h-10zM336 283h10v10h-10zM588 239h10v10h-10z"/></g><circle class="signal" cx="688" cy="108" r="11" fill="none" stroke="#F8C956" stroke-width="1.5"/></g>
+</g></svg>
