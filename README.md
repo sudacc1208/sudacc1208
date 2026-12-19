@@ -4,7 +4,7 @@
 
 ### 语言与工具
 
-![Java、TypeScript、Node.js、Electron、Vite、MySQL、PostgreSQL、Redis、Linux、Docker、NGINX、Git、GitHub、Python、Blender、Three.js](https://skillicons.dev/icons?i=java,ts,nodejs,electron,vite,mysql,postgres,redis,linux,docker,nginx,git,github,python,blender,threejs&theme=light&perline=8)
+![Java、TypeScript、Node.js、Electron、Vite、MySQL、PostgreSQL、Redis、Linux、Docker、NGINX、Git、GitHub、Python、Blender、Three.js](https://raw.githubusercontent.com/sudacc1208/sudacc1208/357baecb88228e034ee516316c516f5a21043645/tool-bounce.svg)
 
 ### 开源贡献
 
