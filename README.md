@@ -1,7 +1,5 @@
 ![贡献打砖块：绿色格子取自 GitHub 公开贡献记录，蓝色小球循环打砖块。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/a4328adb6410aebbc6a5ca47b2a2871ff9a92366/contribution-breakout.svg)
 
-![贡献闯关：小人自动跳过 DBX #17100 和 Motty #3434、#3435。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/a295d62fa0b7368f9fcd2cbf02611fdceeebc79a/contribution-runner.svg)
-
 [语言与工具](#语言与工具) · [开源贡献](#开源贡献) · [桌面工具](#桌面工具) · [GitHub 收藏](https://github.com/sudacc1208?tab=stars)
 
 ### 语言与工具
@@ -16,6 +14,8 @@
 | [Motty](https://github.com/t8y2/motty) | [#3435](https://github.com/t8y2/motty/pull/3435) 在终端右键菜单加入锁定入口；[#3434](https://github.com/t8y2/motty/pull/3434) 让长命令预览不再撑开布局。 |
 
 [更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
+
+![贡献闯关：小人自动跳过 DBX #17100 和 Motty #3434、#3435。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/a295d62fa0b7368f9fcd2cbf02611fdceeebc79a/contribution-runner.svg)
 
 ### 桌面工具
 
