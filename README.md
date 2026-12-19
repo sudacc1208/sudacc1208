@@ -15,7 +15,7 @@
 
 [更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
 
-![像素横版闯关：虫子变成萤火、断桥升起，城堡化成公开贡献星图。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/e59d68bbd7f523196d2f5ea57025183f29bc9c11/contribution-runner.svg)
+![像素横版闯关：虫子变成萤火、断桥升起，城堡化成公开贡献星图。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/7ac96a31c6dd3c780351634a95ad41b56128508d/contribution-runner.svg)
 
 ### 桌面工具
 
