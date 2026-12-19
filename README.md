@@ -1,8 +1,5 @@
 ![sudacc · Side Quest Lab，黑黄像素封面](./side-quest.svg)
 
-**苏打 · Java 开发**  
-平时写后端，下班做点 Windows 桌面工具，也给自己常用的开源软件修 bug。
-
 [开源贡献](#开源贡献) · [桌面工具](#桌面工具) · [GitHub 收藏](https://github.com/sudacc1208?tab=stars)
 
 ### 开源贡献
