@@ -15,7 +15,7 @@
 
 [更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
 
-![贡献闯关：小人自动跳过 DBX #17100 和 Motty #3434、#3435。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/a295d62fa0b7368f9fcd2cbf02611fdceeebc79a/contribution-runner.svg)
+![横版闯关：小人依次跳过 BUG、ISSUE、PR。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/d49e5007808068958f4a2118516d9d01d0e71c12/contribution-runner.svg)
 
 ### 桌面工具
 
