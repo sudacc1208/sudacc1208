@@ -1,6 +1,13 @@
 ![sudacc · Side Quest Lab，黑黄像素封面](./side-quest.svg)
 
-[开源贡献](#开源贡献) · [桌面工具](#桌面工具) · [GitHub 收藏](https://github.com/sudacc1208?tab=stars)
+[语言与工具](#语言与工具) · [开源贡献](#开源贡献) · [桌面工具](#桌面工具) · [GitHub 收藏](https://github.com/sudacc1208?tab=stars)
+
+### 语言与工具
+
+**在用**：`Java` · `TypeScript` · `Linux` · `Docker`  
+**在学和试做**：`Python` · `Blender` · `Three.js`
+
+![技术坐标：横向从桌面到服务端，纵向区分在用和探索。](./tech-map.svg)
 
 ### 开源贡献
 
