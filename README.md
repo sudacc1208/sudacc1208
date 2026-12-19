@@ -4,7 +4,7 @@
 
 ### 语言与工具
 
-![Java、TypeScript、Node.js、Electron、Vite、MySQL、PostgreSQL、Redis、Linux、Docker、NGINX、Git、GitHub、Python、Blender、Three.js](https://raw.githubusercontent.com/sudacc1208/sudacc1208/357baecb88228e034ee516316c516f5a21043645/tool-bounce.svg)
+![Java、TypeScript、Node.js、Electron、Vite、MySQL、PostgreSQL、Redis、Linux、Docker、NGINX、Git、GitHub、Python、Blender、Three.js](https://raw.githubusercontent.com/sudacc1208/sudacc1208/0f389ff6d3e1cd7d115fe43101cebfd02c466a2b/tool-bounce.svg)
 
 ### 开源贡献
 
