@@ -1,4 +1,4 @@
-![贡献打砖块：绿色格子取自 GitHub 公开贡献记录，蓝色小球循环打砖块。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/3f9760ee139f4b6983ddb42f66c83a16d62d4bcb/contribution-breakout.svg)
+![贡献打砖块：绿色格子取自 GitHub 公开贡献记录，蓝色小球循环打砖块。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/a4328adb6410aebbc6a5ca47b2a2871ff9a92366/contribution-breakout.svg)
 
 [语言与工具](#语言与工具) · [开源贡献](#开源贡献) · [桌面工具](#桌面工具) · [GitHub 收藏](https://github.com/sudacc1208?tab=stars)
 
