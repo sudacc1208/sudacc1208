@@ -15,7 +15,7 @@
 
 [更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
 
-![像素横版闯关：小人二段跳、滑铲和空中冲刺穿过遗迹，城堡化成 GitHub 贡献星图。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/f8563d22ccf6c52865ec74cf7aa4fbb0f5a335e9/contribution-runner.svg)
+![像素横版闯关：小人二段跳、滑铲和空中冲刺穿过遗迹，在城堡前通关并显示 WIN。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/2fcd476d601d93da4759cc2c26c0eaac7c3504b2/contribution-runner.svg)
 
 ### 桌面工具
 
