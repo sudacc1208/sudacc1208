@@ -4,7 +4,7 @@
 
 ### 语言与工具
 
-![Java、TypeScript、Node.js、Electron、Vite、MySQL、PostgreSQL、Redis、Linux、Docker、NGINX、Git、GitHub、Python、Blender、Three.js、Spring、Maven、Gradle、IntelliJ IDEA、VS Code、Windows、Ubuntu、Debian、Bash、PowerShell、GitHub Actions、SQLite、JavaScript、HTML、CSS、Cloudflare、Markdown、Obsidian、Vue、pnpm](https://raw.githubusercontent.com/sudacc1208/sudacc1208/95e79f828b15ea205ff2b245cff36486c31e3226/tool-bounce.svg)
+![Java、TypeScript、JavaScript、Python、HTML、CSS、Bash、PowerShell、Spring、Vue、Node.js、Electron、Vite、Three.js、MySQL、PostgreSQL、Redis、SQLite、Linux、Docker、NGINX、Cloudflare](https://raw.githubusercontent.com/sudacc1208/sudacc1208/841c96924c80f07956467b71cb65ed09c08deed8/tool-bounce.svg)
 
 ### 开源贡献
 
@@ -15,7 +15,7 @@
 
 [更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
 
-![像素横版闯关：虫子变成萤火、断桥升起，城堡化成公开贡献星图。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/7ac96a31c6dd3c780351634a95ad41b56128508d/contribution-runner.svg)
+![横版闯关：小人用二段跳和空中冲刺穿越遗迹，城堡最后化成 GitHub 贡献星图。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/35c2276f4be9f6793e30efe17280d89e95c3e375/contribution-runner.svg)
 
 ### 桌面工具
 
