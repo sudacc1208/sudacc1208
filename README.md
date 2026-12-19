@@ -4,8 +4,7 @@
 
 ### 语言与工具
 
-**在用**：`Java` · `TypeScript` · `Linux` · `Docker`  
-**在学和试做**：`Python` · `Blender` · `Three.js`
+![Java、TypeScript、Node.js、Electron、Vite、MySQL、PostgreSQL、Redis、Linux、Docker、NGINX、Git、GitHub、Python、Blender、Three.js](https://skillicons.dev/icons?i=java,ts,nodejs,electron,vite,mysql,postgres,redis,linux,docker,nginx,git,github,python,blender,threejs&theme=light&perline=8)
 
 ### 开源贡献
 
