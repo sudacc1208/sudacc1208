@@ -15,7 +15,7 @@
 
 [更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
 
-![横版闯关：小人跳过 BUG、CI FAIL 和 CONFLICT。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/e20e9ea3f7463bf37f20840c634dce6757e97c32/contribution-runner.svg)
+![像素横版闯关：穿过森林和遗迹，越过机关，在城堡前抵达终点。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/b39ece3d0e4e76006444f122407cb36b19f6e3d1/contribution-runner.svg)
 
 ### 桌面工具
 
