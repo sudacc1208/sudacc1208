@@ -7,8 +7,6 @@
 **在用**：`Java` · `TypeScript` · `Linux` · `Docker`  
 **在学和试做**：`Python` · `Blender` · `Three.js`
 
-![技术坐标：横向从桌面到服务端，纵向区分在用和探索。](./tech-map.svg)
-
 ### 开源贡献
 
 | 项目 | 已合入的改动 |
