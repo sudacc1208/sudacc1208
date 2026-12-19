@@ -15,7 +15,7 @@
 
 [更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
 
-![横版闯关：小人跳过 BUG、CI FAIL 和 CONFLICT。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/bedb87d73ca277cc3fa4de8b21ba9403d0f82803/contribution-runner.svg)
+![横版闯关：小人跳过 BUG、CI FAIL 和 CONFLICT。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/b46f3c91097957259a7411ecc742da0c21209800/contribution-runner.svg)
 
 ### 桌面工具
 
