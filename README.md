@@ -1,10 +1,10 @@
-![贡献打砖块：绿色格子取自 GitHub 公开贡献记录，蓝色小球循环打砖块。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/a4328adb6410aebbc6a5ca47b2a2871ff9a92366/contribution-breakout.svg)
+![贡献打砖块：绿色格子取自 GitHub 公开贡献记录，蓝色小球循环打砖块。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/79ccbedd180c194fef0413ede9bfa3f20124d190/contribution-breakout.svg)
 
 [语言与工具](#语言与工具) · [开源贡献](#开源贡献) · [桌面工具](#桌面工具) · [GitHub 收藏](https://github.com/sudacc1208?tab=stars)
 
 ### 语言与工具
 
-![Java、TypeScript、Node.js、Electron、Vite、MySQL、PostgreSQL、Redis、Linux、Docker、NGINX、Git、GitHub、Python、Blender、Three.js](https://raw.githubusercontent.com/sudacc1208/sudacc1208/0f389ff6d3e1cd7d115fe43101cebfd02c466a2b/tool-bounce.svg)
+![Java、TypeScript、Node.js、Electron、Vite、MySQL、PostgreSQL、Redis、Linux、Docker、NGINX、Git、GitHub、Python、Blender、Three.js](https://raw.githubusercontent.com/sudacc1208/sudacc1208/56cb028423a13e15cd0b07fd9b6e13fd96760fec/tool-bounce.svg)
 
 ### 开源贡献
 
@@ -15,7 +15,7 @@
 
 [更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
 
-![横版闯关：小人跳过 BUG、CI FAIL 和 CONFLICT。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/b46f3c91097957259a7411ecc742da0c21209800/contribution-runner.svg)
+![横版闯关：小人跳过 BUG、CI FAIL 和 CONFLICT。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/ba8cea93c1470a5591e8a3b814a0ec4b95351b55/contribution-runner.svg)
 
 ### 桌面工具
 
