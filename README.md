@@ -15,7 +15,7 @@
 
 [更多开源贡献 ↗](https://github.com/pulls?q=is%3Apr+author%3Asudacc1208+is%3Amerged)
 
-![像素横版闯关：小人二段跳、滑铲和空中冲刺穿过遗迹，从城门跑回树林，持续循环。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/c87d810ddf3dbe5e177ae48e8259830d98aefc5d/contribution-runner.svg)
+![像素横版闯关：小人二段跳、滑铲和空中冲刺穿过遗迹，再跑回起点，动作与镜头连续循环。](https://raw.githubusercontent.com/sudacc1208/sudacc1208/ba74515854f9e487aaad569c0fad1dc3e3f63769/contribution-runner.svg)
 
 ### 桌面工具
 
