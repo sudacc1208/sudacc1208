@@ -1,9 +1,9 @@
 ![贡献打砖块，绿色砖块取自 GitHub 公开贡献记录](https://raw.githubusercontent.com/sudacc1208/sudacc1208/1497b0453401753a05c28a59e061cf4f6f61dfbf/contribution-breakout.svg)
 
 <p align="center">
-  <a href="#语言与工具">技术栈</a> ·
-  <a href="#开源贡献">开源贡献</a> ·
-  <a href="#桌面工具">桌面工具</a> ·
+  <a href="#user-content-语言与工具">技术栈</a> ·
+  <a href="#user-content-开源贡献">开源贡献</a> ·
+  <a href="#user-content-桌面工具">桌面工具</a> ·
   <a href="https://github.com/sudacc1208?tab=stars">收藏 ↗</a>
 </p>
 
